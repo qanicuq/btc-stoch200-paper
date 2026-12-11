@@ -1,8 +1,8 @@
 name: BTC Stoch200 Paper Bot
 
 on:
-  schedule:
-    - cron: '5 * * * *'  # every hour at minute 5
+  # Started by cron-job.org job "BTC Stoch200 paper bot (hourly)", every hour at :05 (Dec 11 2026),
+  # not GitHub's own scheduler, which was starting runs hours late or skipping them.
   workflow_dispatch:  # allow manual run
 
 permissions:
